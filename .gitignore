@@ -1,0 +1,37 @@
+# Local environments / Python caches
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Native build output
+build/
+dist/
+*.spec
+*.exe
+*.app/
+*.dmg
+*.zip
+# Local user data, captures and logs (documented examples under docs stay tracked)
+/records.json
+/ghosts/
+/lan_replays/
+/performance/
+/screenshots/
+*.log
+*.tmp
+# Editor, OS and local configuration
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.pem
+*.key

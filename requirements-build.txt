@@ -1,0 +1,2 @@
+# Optional; never needed to play from source.
+pyinstaller>=6,<7

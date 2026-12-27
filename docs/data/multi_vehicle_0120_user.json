@@ -1,0 +1,53 @@
+{
+  "source": "User-supplied terminal output, 2026-12-15",
+  "command": "python3 tools/demo_multivehicle.py",
+  "hardware": "not specified in supplied output",
+  "results": [
+    {
+      "players": 1,
+      "ticks": 600,
+      "median_ms": 0.0926,
+      "p95_ms": 0.1054,
+      "contact_events": 0,
+      "final_speeds_kmh": [
+        71.06
+      ]
+    },
+    {
+      "players": 2,
+      "ticks": 600,
+      "median_ms": 0.1943,
+      "p95_ms": 0.2043,
+      "contact_events": 0,
+      "final_speeds_kmh": [
+        71.06,
+        7.74
+      ]
+    },
+    {
+      "players": 3,
+      "ticks": 600,
+      "median_ms": 0.3839,
+      "p95_ms": 0.4206,
+      "contact_events": 309,
+      "final_speeds_kmh": [
+        106.28,
+        7.74,
+        99.03
+      ]
+    },
+    {
+      "players": 4,
+      "ticks": 600,
+      "median_ms": 0.5322,
+      "p95_ms": 0.6525,
+      "contact_events": 541,
+      "final_speeds_kmh": [
+        106.28,
+        10.24,
+        99.03,
+        10.24
+      ]
+    }
+  ]
+}

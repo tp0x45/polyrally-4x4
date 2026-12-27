@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#122430"/>
+<text x="40" y="48" font-family="DejaVu Sans,sans-serif" font-size="29" fill="#e4edf0" font-weight="bold">POLY RALLY 4×4  /  RELEASE READINESS</text>
+<text x="40" y="80" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#a9c7d6" font-weight="normal">v0.13.0  •  Regression evidence and remaining physical acceptance</text>
+<rect x="40" y="108" width="265" height="106" rx="10" fill="#254739"/>
+<text x="58" y="150" font-family="DejaVu Sans,sans-serif" font-size="30" fill="#b5e5bf" font-weight="bold">179 / 179</text>
+<text x="58" y="187" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#e4edf0" font-weight="normal">unit tests</text>
+<rect x="325" y="108" width="265" height="106" rx="10" fill="#254739"/>
+<text x="343" y="150" font-family="DejaVu Sans,sans-serif" font-size="30" fill="#b5e5bf" font-weight="bold">14 / 14</text>
+<text x="343" y="187" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#e4edf0" font-weight="normal">stub integration runs</text>
+<rect x="610" y="108" width="265" height="106" rx="10" fill="#254739"/>
+<text x="628" y="150" font-family="DejaVu Sans,sans-serif" font-size="30" fill="#b5e5bf" font-weight="bold">42 / 42</text>
+<text x="628" y="187" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#e4edf0" font-weight="normal">solo AI finishes</text>
+<rect x="895" y="108" width="265" height="106" rx="10" fill="#254739"/>
+<text x="913" y="150" font-family="DejaVu Sans,sans-serif" font-size="30" fill="#b5e5bf" font-weight="bold">0 / 723</text>
+<text x="913" y="187" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#e4edf0" font-weight="normal">unexpected passive props</text>
+<rect x="40" y="242" width="552" height="350" rx="10" fill="#203542"/>
+<rect x="608" y="242" width="552" height="350" rx="10" fill="#203542"/>
+<text x="62" y="280" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#a8d4cc" font-weight="bold">IMPLEMENTED HARDENING</text>
+<text x="630" y="280" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#f2cb86" font-weight="bold">OPEN RC ACCEPTANCE</text>
+<text x="64" y="323" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#e4edf0" font-weight="bold">Local data</text>
+<text x="64" y="349" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#bfd0d8" font-weight="normal">Validated records and whole ghost traces</text>
+<text x="64" y="393" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#e4edf0" font-weight="bold">LAN lobby</text>
+<text x="64" y="419" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#bfd0d8" font-weight="normal">Ordered requests and acknowledgments</text>
+<text x="64" y="463" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#e4edf0" font-weight="bold">Failure UX</text>
+<text x="64" y="489" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#bfd0d8" font-weight="normal">Persistent reason on screen</text>
+<text x="64" y="533" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#e4edf0" font-weight="bold">Rendering</text>
+<text x="64" y="559" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#bfd0d8" font-weight="normal">Lazy road occluder preparation</text>
+<text x="630" y="323" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#e4edf0" font-weight="bold">Real SDL</text>
+<text x="630" y="349" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#bfd0d8" font-weight="normal">All cameras, cockpits, tracks and audio</text>
+<text x="630" y="393" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#e4edf0" font-weight="bold">Performance</text>
+<text x="630" y="419" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#bfd0d8" font-weight="normal">Matched F11 runs and visual hitching</text>
+<text x="630" y="463" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#e4edf0" font-weight="bold">Physical LAN</text>
+<text x="630" y="489" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#bfd0d8" font-weight="normal">Two and four PCs, contacts and recovery</text>
+<text x="630" y="533" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#e4edf0" font-weight="bold">Distribution</text>
+<text x="630" y="559" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#bfd0d8" font-weight="normal">Native Linux / Windows builds</text>
+<rect x="40" y="616" width="1120" height="68" rx="10" fill="#314958"/>
+<text x="64" y="658" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#e4edf0" font-weight="bold">v0.13.0  →  v1.0.0-rc1 after critical fixes  →  stable after physical acceptance</text>
+</svg>

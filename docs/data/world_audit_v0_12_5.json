@@ -1,0 +1,301 @@
+[
+  {
+    "id": "stunt_circuit",
+    "title": "PODGORICA STUNT SPEEDWAY III",
+    "roads": 1,
+    "length_m": 2302.4,
+    "elevation_range_m": 5.74,
+    "min_grade_pct": -7.76,
+    "max_grade_pct": 7.42,
+    "min_radius_m": 14.22,
+    "ramps": 4,
+    "loops": 2,
+    "surface_samples": 1932,
+    "terrain_intrusion_m": 0.0,
+    "terrain_gap_m": 2.268,
+    "worst_intrusion_xz": null,
+    "safe_anchor_candidates": 289,
+    "scenery_checked": 60,
+    "min_clearance_m": 9.369,
+    "unexpected_scenery": [],
+    "box_colliders": 1,
+    "routes": [
+      {
+        "name": "Podgorica Stunt Speedway III",
+        "free": false,
+        "strict": true,
+        "gates": 22,
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "id": "stunts_arena",
+    "title": "PODGORICA STUNT PARK III",
+    "roads": 1,
+    "length_m": 2114.0,
+    "elevation_range_m": 0.0,
+    "min_grade_pct": 0.0,
+    "max_grade_pct": 0.0,
+    "min_radius_m": 29.17,
+    "ramps": 3,
+    "loops": 2,
+    "surface_samples": 1632,
+    "terrain_intrusion_m": 0.005,
+    "terrain_gap_m": 0.003,
+    "worst_intrusion_xz": [
+      46.78,
+      689.17
+    ],
+    "safe_anchor_candidates": 241,
+    "scenery_checked": 24,
+    "min_clearance_m": 2.962,
+    "unexpected_scenery": [],
+    "box_colliders": 1,
+    "routes": [
+      {
+        "name": "Stunt Park III Free Drive",
+        "free": true,
+        "strict": false,
+        "gates": 0,
+        "ordered": null
+      },
+      {
+        "name": "Stunt Park III Stunt Lap",
+        "free": false,
+        "strict": true,
+        "gates": 18,
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "id": "polygon",
+    "title": "RALLYCROSS PROVING GROUND",
+    "roads": 1,
+    "length_m": 1106.2,
+    "elevation_range_m": 4.25,
+    "min_grade_pct": -4.08,
+    "max_grade_pct": 4.06,
+    "min_radius_m": 12.86,
+    "ramps": 1,
+    "loops": 0,
+    "surface_samples": 1344,
+    "terrain_intrusion_m": 0.094,
+    "terrain_gap_m": 0.047,
+    "worst_intrusion_xz": [
+      155.41,
+      213.67
+    ],
+    "safe_anchor_candidates": 217,
+    "scenery_checked": 73,
+    "min_clearance_m": 5.634,
+    "unexpected_scenery": [],
+    "box_colliders": 1,
+    "routes": [
+      {
+        "name": "RALLYCROSS PROVING GROUND",
+        "free": false,
+        "strict": true,
+        "gates": 9,
+        "ordered": true
+      },
+      {
+        "name": "Rallycross Sprint",
+        "free": false,
+        "strict": true,
+        "gates": 1,
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "id": "mountain",
+    "title": "\u017dABLJAK & DURMITOR SNOW PASS II",
+    "roads": 1,
+    "length_m": 1601.3,
+    "elevation_range_m": 150.0,
+    "min_grade_pct": -16.79,
+    "max_grade_pct": 27.94,
+    "min_radius_m": 13.34,
+    "ramps": 1,
+    "loops": 0,
+    "surface_samples": 1320,
+    "terrain_intrusion_m": 0.0,
+    "terrain_gap_m": 0.12,
+    "worst_intrusion_xz": null,
+    "safe_anchor_candidates": 216,
+    "scenery_checked": 142,
+    "min_clearance_m": 1.707,
+    "unexpected_scenery": [],
+    "box_colliders": 22,
+    "routes": [
+      {
+        "name": "Durmitor Alpine Switchbacks II",
+        "free": false,
+        "strict": true,
+        "gates": 13,
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "id": "podgorica_coast",
+    "title": "PODGORICA - ADRIATIC RALLY II",
+    "roads": 1,
+    "length_m": 2657.0,
+    "elevation_range_m": 54.15,
+    "min_grade_pct": -10.58,
+    "max_grade_pct": 12.5,
+    "min_radius_m": 42.43,
+    "ramps": 0,
+    "loops": 0,
+    "surface_samples": 1632,
+    "terrain_intrusion_m": 0.127,
+    "terrain_gap_m": 0.51,
+    "worst_intrusion_xz": [
+      487.18,
+      920.19
+    ],
+    "safe_anchor_candidates": 272,
+    "scenery_checked": 90,
+    "min_clearance_m": 0.752,
+    "unexpected_scenery": [],
+    "box_colliders": 30,
+    "routes": [
+      {
+        "name": "PODGORICA - ADRIATIC RALLY II",
+        "free": false,
+        "strict": true,
+        "gates": 23,
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "id": "lovcen",
+    "title": "LOVCEN HILL CLIMB II",
+    "roads": 1,
+    "length_m": 1560.7,
+    "elevation_range_m": 170.0,
+    "min_grade_pct": -3.81,
+    "max_grade_pct": 26.69,
+    "min_radius_m": 14.05,
+    "ramps": 0,
+    "loops": 0,
+    "surface_samples": 1056,
+    "terrain_intrusion_m": 0.0,
+    "terrain_gap_m": 0.12,
+    "worst_intrusion_xz": null,
+    "safe_anchor_candidates": 176,
+    "scenery_checked": 78,
+    "min_clearance_m": 1.703,
+    "unexpected_scenery": [],
+    "box_colliders": 7,
+    "routes": [
+      {
+        "name": "Lovcen Hill Climb II",
+        "free": false,
+        "strict": true,
+        "gates": 13,
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "id": "skadar",
+    "title": "SKADAR GRAVEL RALLY II",
+    "roads": 1,
+    "length_m": 1633.0,
+    "elevation_range_m": 9.22,
+    "min_grade_pct": -3.01,
+    "max_grade_pct": 3.22,
+    "min_radius_m": 31.24,
+    "ramps": 2,
+    "loops": 0,
+    "surface_samples": 1248,
+    "terrain_intrusion_m": 0.049,
+    "terrain_gap_m": 0.103,
+    "worst_intrusion_xz": [
+      504.8,
+      487.86
+    ],
+    "safe_anchor_candidates": 194,
+    "scenery_checked": 67,
+    "min_clearance_m": 1.842,
+    "unexpected_scenery": [],
+    "box_colliders": 16,
+    "routes": [
+      {
+        "name": "SKADAR GRAVEL RALLY II",
+        "free": false,
+        "strict": true,
+        "gates": 14,
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "id": "moraca",
+    "title": "MORACA CANYON RALLY II",
+    "roads": 1,
+    "length_m": 3531.2,
+    "elevation_range_m": 125.0,
+    "min_grade_pct": -28.42,
+    "max_grade_pct": 25.81,
+    "min_radius_m": 20.19,
+    "ramps": 0,
+    "loops": 0,
+    "surface_samples": 1548,
+    "terrain_intrusion_m": 0.0,
+    "terrain_gap_m": 2.677,
+    "worst_intrusion_xz": null,
+    "safe_anchor_candidates": 258,
+    "scenery_checked": 95,
+    "min_clearance_m": 2.617,
+    "unexpected_scenery": [],
+    "box_colliders": 0,
+    "routes": [
+      {
+        "name": "Moraca Canyon / Mountain Pass II",
+        "free": false,
+        "strict": true,
+        "gates": 22,
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "id": "extreme_trail",
+    "title": "4x4 EXTREME TRAIL II",
+    "roads": 1,
+    "length_m": 833.7,
+    "elevation_range_m": 41.76,
+    "min_grade_pct": -18.22,
+    "max_grade_pct": 31.93,
+    "min_radius_m": 4.06,
+    "ramps": 0,
+    "loops": 0,
+    "surface_samples": 1080,
+    "terrain_intrusion_m": 0.54,
+    "terrain_gap_m": 0.79,
+    "worst_intrusion_xz": [
+      134.42,
+      408.93
+    ],
+    "safe_anchor_candidates": 176,
+    "scenery_checked": 82,
+    "min_clearance_m": 0.457,
+    "unexpected_scenery": [],
+    "box_colliders": 0,
+    "routes": [
+      {
+        "name": "Extreme Trail II",
+        "free": false,
+        "strict": true,
+        "gates": 9,
+        "ordered": true
+      }
+    ]
+  }
+]

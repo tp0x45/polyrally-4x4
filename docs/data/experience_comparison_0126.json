@@ -1,0 +1,56 @@
+{
+  "extreme_trail": {
+    "road_route_stunts_cameras_match": true,
+    "scenery_before": 86,
+    "scenery_after": 91,
+    "new_landmarks": 5
+  },
+  "lovcen": {
+    "road_route_stunts_cameras_match": true,
+    "scenery_before": 82,
+    "scenery_after": 89,
+    "new_landmarks": 7
+  },
+  "moraca": {
+    "road_route_stunts_cameras_match": true,
+    "scenery_before": 143,
+    "scenery_after": 149,
+    "new_landmarks": 6
+  },
+  "mountain": {
+    "road_route_stunts_cameras_match": true,
+    "scenery_before": 197,
+    "scenery_after": 201,
+    "new_landmarks": 4
+  },
+  "polygon": {
+    "road_route_stunts_cameras_match": true,
+    "scenery_before": 75,
+    "scenery_after": 79,
+    "new_landmarks": 4
+  },
+  "skadar": {
+    "road_route_stunts_cameras_match": true,
+    "scenery_before": 69,
+    "scenery_after": 77,
+    "new_landmarks": 8
+  },
+  "stunt_circuit": {
+    "road_route_stunts_cameras_match": true,
+    "scenery_before": 223,
+    "scenery_after": 223,
+    "new_landmarks": 0
+  },
+  "stunts_arena": {
+    "road_route_stunts_cameras_match": true,
+    "scenery_before": 72,
+    "scenery_after": 72,
+    "new_landmarks": 0
+  },
+  "replacement": {
+    "removed_from_menu": "podgorica_coast",
+    "new_id": "adriatic_gp",
+    "landmarks": 68,
+    "scenery_count": 141
+  }
+}

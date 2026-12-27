@@ -1,0 +1,69 @@
+name: Windows release candidate
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  windows-candidate:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - name: Check version tag and draft release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ($env:GITHUB_REF -cnotmatch '^refs/tags/v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$') {
+            throw 'Run this workflow from an existing version tag.'
+          }
+          $tag = $env:GITHUB_REF_NAME
+          $asset = "polyrally-4x4-$tag-windows-x64.zip"
+          $releaseJson = gh release view $tag --repo "$env:GITHUB_REPOSITORY" --json isDraft,isPrerelease,assets
+          if ($LASTEXITCODE -ne 0) { throw 'Existing draft pre-release required.' }
+          $release = $releaseJson | ConvertFrom-Json
+          if (-not $release.isDraft -or -not $release.isPrerelease) { throw 'Existing draft pre-release required.' }
+          if ($release.assets.name -contains $asset) { throw 'Windows asset already exists; no overwrite.' }
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - name: Install build dependencies
+        run: python -m pip install -r requirements.txt -r requirements-build.txt
+      - name: Local regression gate
+        run: python tools/release_check.py
+      - name: Build Windows executable
+        run: python -m PyInstaller --noconfirm --clean --onefile --console --name polyrally-4x4 polyrally.py
+      - name: Collect candidate and license inventory
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Path candidate | Out-Null
+          Copy-Item dist/polyrally-4x4.exe,LICENSE,THIRD_PARTY_NOTICES.md,DISTRIBUTION.md candidate/
+          python -m pip freeze | Out-File -Encoding utf8 candidate/installed-packages.txt
+          if ($LASTEXITCODE -ne 0) { throw 'Dependency inventory failed.' }
+          python tools/collect_binary_notices.py candidate/package-notices
+          if ($LASTEXITCODE -ne 0) { throw 'License inventory failed.' }
+          $commit = git rev-parse HEAD
+          if ($LASTEXITCODE -ne 0) { throw 'Unable to determine source revision.' }
+          @("Version: $env:GITHUB_REF_NAME", "Source commit: $commit", "Platform: Windows x64", 'Interactive Windows testing: pending') | Set-Content -Encoding utf8 candidate/BUILD_INFO.txt
+          $base = "polyrally-4x4-$env:GITHUB_REF_NAME-windows-x64"
+          python -c "import shutil,sys; shutil.make_archive(sys.argv[1], 'zip', 'candidate')" $base
+          if ($LASTEXITCODE -ne 0) { throw 'Packaging failed.' }
+      - name: Attach ZIP to draft pre-release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $tag = $env:GITHUB_REF_NAME
+          $asset = "polyrally-4x4-$tag-windows-x64.zip"
+          $releaseJson = gh release view $tag --repo "$env:GITHUB_REPOSITORY" --json isDraft,isPrerelease,assets
+          if ($LASTEXITCODE -ne 0) { throw 'Existing draft pre-release required.' }
+          $release = $releaseJson | ConvertFrom-Json
+          if (-not $release.isDraft -or -not $release.isPrerelease) { throw 'Release must remain a draft pre-release.' }
+          if ($release.assets.name -contains $asset) { throw 'Windows asset already exists; no overwrite.' }
+          gh release upload $tag $asset --repo "$env:GITHUB_REPOSITORY"
+          if ($LASTEXITCODE -ne 0) { throw 'Release upload failed.' }

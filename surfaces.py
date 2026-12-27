@@ -1,0 +1,68 @@
+"""Shared immutable-by-convention surface definitions."""
+SURFACES = {
+    "asphalt": {
+        "label": "DRY ASPHALT",
+        "grip": 1.00,
+        "drag": 0.014,
+        "sky": (62, 118, 185),
+        "ground": (76, 112, 62),
+        "grid": (64, 98, 52),
+        "road_fill": (64, 68, 74),
+        "road_edge": (235, 238, 244),
+        "road_center": (248, 200, 58),
+        "hill": (54, 88, 122),
+    },
+    "rain": {
+        "label": "RAIN / WET",
+        "grip": 0.72,
+        "drag": 0.022,
+        "sky": (42, 64, 92),
+        "ground": (48, 70, 52),
+        "grid": (40, 60, 44),
+        "road_fill": (44, 54, 68),
+        "road_edge": (175, 205, 238),
+        "road_center": (125, 175, 225),
+        "hill": (38, 56, 78),
+    },
+    "gravel": {
+        "label": "GRAVEL / MACADAM",
+        "grip": 0.66,
+        "drag": 0.036,
+        "sky": (78, 134, 196),
+        "ground": (96, 108, 60),
+        "grid": (82, 92, 50),
+        "road_fill": (132, 104, 72),
+        "road_edge": (212, 182, 136),
+        "road_center": (166, 134, 92),
+        "hill": (78, 98, 114),
+    },
+    "mud": {
+        "label": "MUD / OFF-ROAD",
+        "grip": 0.44,
+        "drag": 0.078,
+        "sky": (72, 92, 114),
+        "ground": (72, 64, 42),
+        "grid": (60, 52, 34),
+        "road_fill": (84, 54, 32),
+        "road_edge": (138, 96, 58),
+        "road_center": (106, 70, 42),
+        "hill": (58, 72, 82),
+    },
+    "snow": {
+        "label": "SNOW / ICE",
+        "grip": 0.34,
+        "drag": 0.026,
+        "sky": (110, 152, 198),
+        "ground": (205, 222, 236),
+        "grid": (176, 198, 218),
+        "road_fill": (152, 174, 196),
+        "road_edge": (245, 250, 255),
+        "road_center": (120, 170, 215),
+        "hill": (132, 162, 192),
+    },
+}
+
+SURFACE_KEYS = list(SURFACES.keys())
+# Native trail-only surface; not part of W weather cycling.
+SURFACES['water'] = dict(SURFACES['gravel'], label='WATER / FORD', grip=.58, drag=.045,
+                         road_fill=(63,125,146), road_edge=(130,195,201), road_center=(102,166,181))

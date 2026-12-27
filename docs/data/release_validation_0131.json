@@ -1,0 +1,206 @@
+{
+  "version": "0.13.1",
+  "date": "2026-12-25",
+  "provenance": "Maintainer-reported Linux regression results, transcribed from the test output; not an independent rerun.",
+  "platform": "Linux (maintainer development system; exact interpreter and hardware not included in submitted log)",
+  "source_scan": {
+    "text_files": 217,
+    "review_findings": 0
+  },
+  "unit_tests": {
+    "passed": 179,
+    "total": 179,
+    "elapsed_seconds": 62.649
+  },
+  "full_gate": {
+    "passed": 16,
+    "total": 16,
+    "solo_stub_passed": 3,
+    "lan_stub_passed": 11,
+    "track_audit_passed": true
+  },
+  "solo_ai_finishes": 42,
+  "track_audit": [
+    {
+      "stage": "stunt_circuit",
+      "length_m": 2302.4,
+      "grade_min_pct": -7.76,
+      "grade_max_pct": 7.42,
+      "terrain_intrusion_m": 0,
+      "terrain_gap_m": 2.268,
+      "safe_anchors": 289,
+      "unexpected_props": 0
+    },
+    {
+      "stage": "stunts_arena",
+      "length_m": 2114.0,
+      "grade_min_pct": 0,
+      "grade_max_pct": 0,
+      "terrain_intrusion_m": 0.005,
+      "terrain_gap_m": 0.003,
+      "safe_anchors": 241,
+      "unexpected_props": 0
+    },
+    {
+      "stage": "polygon",
+      "length_m": 1106.2,
+      "grade_min_pct": -4.08,
+      "grade_max_pct": 4.06,
+      "terrain_intrusion_m": 0.094,
+      "terrain_gap_m": 0.047,
+      "safe_anchors": 217,
+      "unexpected_props": 0
+    },
+    {
+      "stage": "mountain",
+      "length_m": 1601.3,
+      "grade_min_pct": -16.79,
+      "grade_max_pct": 27.94,
+      "terrain_intrusion_m": 0,
+      "terrain_gap_m": 0.12,
+      "safe_anchors": 216,
+      "unexpected_props": 0
+    },
+    {
+      "stage": "adriatic_gp",
+      "length_m": 2676.7,
+      "grade_min_pct": -4.96,
+      "grade_max_pct": 2.55,
+      "terrain_intrusion_m": 0,
+      "terrain_gap_m": 0.12,
+      "safe_anchors": 322,
+      "unexpected_props": 0
+    },
+    {
+      "stage": "lovcen",
+      "length_m": 1560.7,
+      "grade_min_pct": -3.81,
+      "grade_max_pct": 26.69,
+      "terrain_intrusion_m": 0,
+      "terrain_gap_m": 0.12,
+      "safe_anchors": 176,
+      "unexpected_props": 0
+    },
+    {
+      "stage": "skadar",
+      "length_m": 1633.0,
+      "grade_min_pct": -3.01,
+      "grade_max_pct": 3.22,
+      "terrain_intrusion_m": 0.049,
+      "terrain_gap_m": 0.103,
+      "safe_anchors": 194,
+      "unexpected_props": 0
+    },
+    {
+      "stage": "moraca",
+      "length_m": 3531.2,
+      "grade_min_pct": -28.42,
+      "grade_max_pct": 25.81,
+      "terrain_intrusion_m": 0,
+      "terrain_gap_m": 2.677,
+      "safe_anchors": 258,
+      "unexpected_props": 0
+    },
+    {
+      "stage": "extreme_trail",
+      "length_m": 833.7,
+      "grade_min_pct": -18.22,
+      "grade_max_pct": 31.93,
+      "terrain_intrusion_m": 0.54,
+      "terrain_gap_m": 0.79,
+      "safe_anchors": 176,
+      "unexpected_props": 0
+    }
+  ],
+  "solo_ai_times_seconds": {
+    "stunt_circuit": {
+      "ARCADE": [
+        83.65,
+        71.3,
+        80.8
+      ],
+      "BALANCED": [
+        87.93,
+        74.73,
+        85.02
+      ]
+    },
+    "polygon": {
+      "ARCADE": [
+        49.83,
+        47.38,
+        45.48
+      ],
+      "BALANCED": [
+        54.92,
+        52.1,
+        50.28
+      ]
+    },
+    "mountain": {
+      "ARCADE": [
+        69.63,
+        64.17,
+        63.88
+      ],
+      "BALANCED": [
+        78.75,
+        73.28,
+        73.2
+      ]
+    },
+    "adriatic_gp": {
+      "ARCADE": [
+        85.75,
+        72.13,
+        81.7
+      ],
+      "BALANCED": [
+        89.32,
+        76.15,
+        85.83
+      ]
+    },
+    "lovcen": {
+      "ARCADE": [
+        62.55,
+        57.95,
+        62.87
+      ],
+      "BALANCED": [
+        72.18,
+        66.6,
+        73.7
+      ]
+    },
+    "skadar": {
+      "ARCADE": [
+        61.02,
+        54.42,
+        56.03
+      ],
+      "BALANCED": [
+        65.83,
+        59.47,
+        61.07
+      ]
+    },
+    "moraca": {
+      "ARCADE": [
+        119.45,
+        102.17,
+        114.12
+      ],
+      "BALANCED": [
+        126.25,
+        108.85,
+        121.48
+      ]
+    }
+  },
+  "limitations": [
+    "Stub SDL and real loopback transport, not physical multi-PC LAN.",
+    "No evidence of live graphics, audio, FPS, native binary or non-Linux platform acceptance.",
+    "Source scanner does not inspect Git history, imagery, third-party rights or every secret."
+  ]
+}

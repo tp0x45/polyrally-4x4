@@ -1,0 +1,29 @@
+{
+  "method": "SDL-stub static start, 800x600, 3 opponents, 80 frames per run",
+  "samples": [
+    {
+      "version": "0.12.4",
+      "detail": "LOW",
+      "median_ms": 3.570104,
+      "p95_ms": 5.070278
+    },
+    {
+      "version": "0.12.5",
+      "detail": "LOW",
+      "median_ms": 4.502418,
+      "p95_ms": 5.812034
+    },
+    {
+      "version": "0.12.4",
+      "detail": "HIGH",
+      "median_ms": 5.087024,
+      "p95_ms": 7.098608
+    },
+    {
+      "version": "0.12.5",
+      "detail": "HIGH",
+      "median_ms": 5.54081,
+      "p95_ms": 7.024891
+    }
+  ]
+}

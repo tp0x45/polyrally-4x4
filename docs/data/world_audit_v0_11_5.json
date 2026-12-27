@@ -1,0 +1,411 @@
+[
+  {
+    "id": "stunt_circuit",
+    "title": "PODGORICA STUNT SPEEDWAY",
+    "roads": 1,
+    "length_m": 2281.0,
+    "elevation_range_m": 5.74,
+    "min_grade_pct": -7.76,
+    "max_grade_pct": 7.42,
+    "min_radius_m": 31.52,
+    "ramps": 1,
+    "loops": 1,
+    "surface_samples": 1740,
+    "terrain_intrusion_m": 0.113,
+    "terrain_gap_m": 2.268,
+    "worst_intrusion_xz": [
+      39.3,
+      -118.66
+    ],
+    "safe_anchor_candidates": 277,
+    "scenery_checked": 52,
+    "min_clearance_m": 1.423,
+    "unexpected_scenery": [],
+    "box_colliders": 1,
+    "routes": [
+      {
+        "name": "Podgorica Stunt Speedway",
+        "free": false,
+        "strict": true,
+        "gates": 20,
+        "ordered": true
+      }
+    ],
+    "ai_finish_seconds": {
+      "ARCADE": [
+        76.17,
+        63.17,
+        72.63
+      ],
+      "BALANCED": [
+        79.3,
+        66.28,
+        76.03
+      ]
+    }
+  },
+  {
+    "id": "stunts_arena",
+    "title": "PODGORICA STUNT PARK",
+    "roads": 7,
+    "length_m": 2034.7,
+    "elevation_range_m": 2.15,
+    "min_grade_pct": -0.79,
+    "max_grade_pct": 1.19,
+    "min_radius_m": 21.84,
+    "ramps": 3,
+    "loops": 2,
+    "surface_samples": 1452,
+    "terrain_intrusion_m": 0.07,
+    "terrain_gap_m": 0.105,
+    "worst_intrusion_xz": [
+      265.54,
+      35.94
+    ],
+    "safe_anchor_candidates": 223,
+    "scenery_checked": 62,
+    "min_clearance_m": 0.287,
+    "unexpected_scenery": [],
+    "box_colliders": 6,
+    "routes": [
+      {
+        "name": "Stunt Park Free Drive",
+        "free": true,
+        "strict": false,
+        "gates": 0,
+        "ordered": null
+      },
+      {
+        "name": "Stunt Run: Jump Ramp -> Vertical Loop -> Arena Lap",
+        "free": false,
+        "strict": false,
+        "gates": 0,
+        "ordered": null
+      },
+      {
+        "name": "Jump Alley Sprint",
+        "free": false,
+        "strict": false,
+        "gates": 0,
+        "ordered": null
+      },
+      {
+        "name": "Loop Alley Sprint",
+        "free": false,
+        "strict": false,
+        "gates": 0,
+        "ordered": null
+      }
+    ]
+  },
+  {
+    "id": "polygon",
+    "title": "4x4 PROVING GROUND POLYGON",
+    "roads": 1,
+    "length_m": 1457.0,
+    "elevation_range_m": 17.38,
+    "min_grade_pct": -7.33,
+    "max_grade_pct": 12.03,
+    "min_radius_m": 53.25,
+    "ramps": 0,
+    "loops": 0,
+    "surface_samples": 1188,
+    "terrain_intrusion_m": 0.055,
+    "terrain_gap_m": 0.356,
+    "worst_intrusion_xz": [
+      217.25,
+      335.05
+    ],
+    "safe_anchor_candidates": 183,
+    "scenery_checked": 134,
+    "min_clearance_m": 1.367,
+    "unexpected_scenery": [],
+    "box_colliders": 2,
+    "routes": [
+      {
+        "name": "Polygon Lap: Full 4x4 Proving Ground (Mud, Hill Climb, Moguls)",
+        "free": false,
+        "strict": true,
+        "gates": 12,
+        "ordered": true
+      },
+      {
+        "name": "Hill Climb Sprint: Start -> 4x4 Summit Crest",
+        "free": false,
+        "strict": false,
+        "gates": 0,
+        "ordered": null
+      }
+    ],
+    "ai_finish_seconds": {
+      "ARCADE": [
+        52.43,
+        46.5,
+        48.62
+      ],
+      "BALANCED": [
+        56.15,
+        50.25,
+        53.17
+      ]
+    }
+  },
+  {
+    "id": "mountain",
+    "title": "\u017dABLJAK & DURMITOR SNOW PASS",
+    "roads": 1,
+    "length_m": 1600.9,
+    "elevation_range_m": 150.0,
+    "min_grade_pct": -16.79,
+    "max_grade_pct": 27.94,
+    "min_radius_m": 13.34,
+    "ramps": 0,
+    "loops": 0,
+    "surface_samples": 1320,
+    "terrain_intrusion_m": 0.506,
+    "terrain_gap_m": 0.953,
+    "worst_intrusion_xz": [
+      71.25,
+      504.39
+    ],
+    "safe_anchor_candidates": 220,
+    "scenery_checked": 167,
+    "min_clearance_m": 0.079,
+    "unexpected_scenery": [],
+    "box_colliders": 44,
+    "routes": [
+      {
+        "name": "Durmitor Alpine Switchbacks / Sedlo (+150m)",
+        "free": false,
+        "strict": true,
+        "gates": 13,
+        "ordered": true
+      }
+    ],
+    "ai_finish_seconds": {
+      "ARCADE": [
+        70.63,
+        65.87,
+        64.08
+      ],
+      "BALANCED": [
+        80.43,
+        75.93,
+        73.83
+      ]
+    }
+  },
+  {
+    "id": "podgorica_coast",
+    "title": "PODGORICA -> ADRIATIC COAST",
+    "roads": 1,
+    "length_m": 2176.3,
+    "elevation_range_m": 16.06,
+    "min_grade_pct": -2.25,
+    "max_grade_pct": 2.8,
+    "min_radius_m": 241.08,
+    "ramps": 0,
+    "loops": 0,
+    "surface_samples": 924,
+    "terrain_intrusion_m": 0.059,
+    "terrain_gap_m": 0.089,
+    "worst_intrusion_xz": [
+      119.38,
+      1913.34
+    ],
+    "safe_anchor_candidates": 154,
+    "scenery_checked": 109,
+    "min_clearance_m": 1.038,
+    "unexpected_scenery": [],
+    "box_colliders": 37,
+    "routes": [
+      {
+        "name": "Podgorica to Coast",
+        "free": false,
+        "strict": true,
+        "gates": 18,
+        "ordered": true
+      }
+    ],
+    "ai_finish_seconds": {
+      "ARCADE": [
+        68.55,
+        53.08,
+        63.58
+      ],
+      "BALANCED": [
+        70.53,
+        55.22,
+        65.98
+      ]
+    }
+  },
+  {
+    "id": "lovcen",
+    "title": "LOVCEN HILL CLIMB",
+    "roads": 1,
+    "length_m": 1560.7,
+    "elevation_range_m": 180.0,
+    "min_grade_pct": 3.63,
+    "max_grade_pct": 25.22,
+    "min_radius_m": 14.05,
+    "ramps": 0,
+    "loops": 0,
+    "surface_samples": 1056,
+    "terrain_intrusion_m": 1.15,
+    "terrain_gap_m": 0.739,
+    "worst_intrusion_xz": [
+      297.41,
+      228.66
+    ],
+    "safe_anchor_candidates": 176,
+    "scenery_checked": 81,
+    "min_clearance_m": 0.018,
+    "unexpected_scenery": [],
+    "box_colliders": 11,
+    "routes": [
+      {
+        "name": "LOVCEN HILL CLIMB",
+        "free": false,
+        "strict": true,
+        "gates": 13,
+        "ordered": true
+      }
+    ],
+    "ai_finish_seconds": {
+      "ARCADE": [
+        62.57,
+        58.0,
+        62.92
+      ],
+      "BALANCED": [
+        72.03,
+        66.8,
+        73.55
+      ]
+    }
+  },
+  {
+    "id": "skadar",
+    "title": "SKADAR LAKE RALLY",
+    "roads": 1,
+    "length_m": 1702.8,
+    "elevation_range_m": 14.04,
+    "min_grade_pct": -5.12,
+    "max_grade_pct": 4.47,
+    "min_radius_m": 19.56,
+    "ramps": 0,
+    "loops": 0,
+    "surface_samples": 960,
+    "terrain_intrusion_m": 0.072,
+    "terrain_gap_m": 0.091,
+    "worst_intrusion_xz": [
+      310.41,
+      566.2
+    ],
+    "safe_anchor_candidates": 160,
+    "scenery_checked": 77,
+    "min_clearance_m": 0.355,
+    "unexpected_scenery": [],
+    "box_colliders": 13,
+    "routes": [
+      {
+        "name": "SKADAR LAKE RALLY",
+        "free": false,
+        "strict": true,
+        "gates": 14,
+        "ordered": true
+      }
+    ],
+    "ai_finish_seconds": {
+      "ARCADE": [
+        67.28,
+        63.35,
+        61.35
+      ],
+      "BALANCED": [
+        73.95,
+        69.47,
+        67.42
+      ]
+    }
+  },
+  {
+    "id": "moraca",
+    "title": "MORACA CANYON RALLY",
+    "roads": 1,
+    "length_m": 3531.2,
+    "elevation_range_m": 125.0,
+    "min_grade_pct": -28.42,
+    "max_grade_pct": 25.81,
+    "min_radius_m": 20.19,
+    "ramps": 0,
+    "loops": 0,
+    "surface_samples": 1548,
+    "terrain_intrusion_m": 0.433,
+    "terrain_gap_m": 2.677,
+    "worst_intrusion_xz": [
+      297.55,
+      2467.61
+    ],
+    "safe_anchor_candidates": 258,
+    "scenery_checked": 95,
+    "min_clearance_m": 2.617,
+    "unexpected_scenery": [],
+    "box_colliders": 0,
+    "routes": [
+      {
+        "name": "Moraca Canyon / Mountain Pass",
+        "free": false,
+        "strict": true,
+        "gates": 22,
+        "ordered": true
+      }
+    ],
+    "ai_finish_seconds": {
+      "ARCADE": [
+        118.02,
+        100.47,
+        114.03
+      ],
+      "BALANCED": [
+        124.53,
+        106.87,
+        121.35
+      ]
+    }
+  },
+  {
+    "id": "extreme_trail",
+    "title": "4x4 EXTREME TRAIL",
+    "roads": 1,
+    "length_m": 833.7,
+    "elevation_range_m": 41.76,
+    "min_grade_pct": -18.22,
+    "max_grade_pct": 31.93,
+    "min_radius_m": 4.06,
+    "ramps": 0,
+    "loops": 0,
+    "surface_samples": 1080,
+    "terrain_intrusion_m": 0.54,
+    "terrain_gap_m": 0.79,
+    "worst_intrusion_xz": [
+      134.42,
+      408.93
+    ],
+    "safe_anchor_candidates": 176,
+    "scenery_checked": 82,
+    "min_clearance_m": 0.457,
+    "unexpected_scenery": [],
+    "box_colliders": 0,
+    "routes": [
+      {
+        "name": "Extreme Trail",
+        "free": false,
+        "strict": true,
+        "gates": 9,
+        "ordered": true
+      }
+    ]
+  }
+]

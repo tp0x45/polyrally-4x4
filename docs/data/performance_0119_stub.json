@@ -1,0 +1,322 @@
+[
+  {
+    "repeat": 1,
+    "version": "0118",
+    "stage": 0,
+    "name": "Speedway",
+    "detail": "HIGH",
+    "median": 5.265509499992049,
+    "p95": 10.12745099995982,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0119",
+    "stage": 0,
+    "name": "Speedway",
+    "detail": "HIGH",
+    "median": 4.356670000021268,
+    "p95": 5.157331999953385,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0118",
+    "stage": 0,
+    "name": "Speedway",
+    "detail": "LOW",
+    "median": 3.800566999984767,
+    "p95": 4.446630000018104,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0119",
+    "stage": 0,
+    "name": "Speedway",
+    "detail": "LOW",
+    "median": 3.0706219999956375,
+    "p95": 3.7578929999995125,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0118",
+    "stage": 3,
+    "name": "Durmitor",
+    "detail": "HIGH",
+    "median": 7.700778999975455,
+    "p95": 10.44471400001612,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0119",
+    "stage": 3,
+    "name": "Durmitor",
+    "detail": "HIGH",
+    "median": 6.535257999985333,
+    "p95": 8.27777399996421,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0118",
+    "stage": 3,
+    "name": "Durmitor",
+    "detail": "LOW",
+    "median": 4.367446000003383,
+    "p95": 5.205815000010716,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0119",
+    "stage": 3,
+    "name": "Durmitor",
+    "detail": "LOW",
+    "median": 3.6640259999956015,
+    "p95": 4.189985000039087,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0118",
+    "stage": 5,
+    "name": "Lovcen",
+    "detail": "HIGH",
+    "median": 5.005358000005344,
+    "p95": 6.0225949999903605,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0119",
+    "stage": 5,
+    "name": "Lovcen",
+    "detail": "HIGH",
+    "median": 5.267693500002224,
+    "p95": 7.910480000020925,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0118",
+    "stage": 5,
+    "name": "Lovcen",
+    "detail": "LOW",
+    "median": 3.8641680000068845,
+    "p95": 5.006283999989591,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0119",
+    "stage": 5,
+    "name": "Lovcen",
+    "detail": "LOW",
+    "median": 3.590395499998067,
+    "p95": 4.669587000023512,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0118",
+    "stage": 7,
+    "name": "Moraca",
+    "detail": "HIGH",
+    "median": 4.296884999973827,
+    "p95": 4.816948000041066,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0119",
+    "stage": 7,
+    "name": "Moraca",
+    "detail": "HIGH",
+    "median": 5.902534499995227,
+    "p95": 10.237757000027159,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0118",
+    "stage": 7,
+    "name": "Moraca",
+    "detail": "LOW",
+    "median": 3.5402049999788687,
+    "p95": 4.789517000006072,
+    "frames": 80
+  },
+  {
+    "repeat": 1,
+    "version": "0119",
+    "stage": 7,
+    "name": "Moraca",
+    "detail": "LOW",
+    "median": 3.264454000003525,
+    "p95": 3.794648999985384,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0119",
+    "stage": 0,
+    "name": "Speedway",
+    "detail": "HIGH",
+    "median": 5.0416124999799194,
+    "p95": 8.106366000049547,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0118",
+    "stage": 0,
+    "name": "Speedway",
+    "detail": "HIGH",
+    "median": 5.056955500009508,
+    "p95": 7.048811999993632,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0119",
+    "stage": 0,
+    "name": "Speedway",
+    "detail": "LOW",
+    "median": 3.166596999989224,
+    "p95": 3.7986840000030497,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0118",
+    "stage": 0,
+    "name": "Speedway",
+    "detail": "LOW",
+    "median": 3.5392884999794205,
+    "p95": 4.679422000037903,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0119",
+    "stage": 3,
+    "name": "Durmitor",
+    "detail": "HIGH",
+    "median": 6.413468499999908,
+    "p95": 8.2814080000162,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0118",
+    "stage": 3,
+    "name": "Durmitor",
+    "detail": "HIGH",
+    "median": 8.933777499976259,
+    "p95": 15.709393000008731,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0119",
+    "stage": 3,
+    "name": "Durmitor",
+    "detail": "LOW",
+    "median": 3.9495720000104484,
+    "p95": 5.524954999998499,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0118",
+    "stage": 3,
+    "name": "Durmitor",
+    "detail": "LOW",
+    "median": 4.192687999989175,
+    "p95": 4.706993000013426,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0119",
+    "stage": 5,
+    "name": "Lovcen",
+    "detail": "HIGH",
+    "median": 5.048387499982709,
+    "p95": 6.351650999988578,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0118",
+    "stage": 5,
+    "name": "Lovcen",
+    "detail": "HIGH",
+    "median": 5.050575500007426,
+    "p95": 5.689313999994283,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0119",
+    "stage": 5,
+    "name": "Lovcen",
+    "detail": "LOW",
+    "median": 3.6855135000166683,
+    "p95": 5.1122639999903186,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0118",
+    "stage": 5,
+    "name": "Lovcen",
+    "detail": "LOW",
+    "median": 4.207359499986296,
+    "p95": 6.514706999951159,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0119",
+    "stage": 7,
+    "name": "Moraca",
+    "detail": "HIGH",
+    "median": 4.371913499994662,
+    "p95": 8.267890000013267,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0118",
+    "stage": 7,
+    "name": "Moraca",
+    "detail": "HIGH",
+    "median": 4.534273000018629,
+    "p95": 6.687348000014026,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0119",
+    "stage": 7,
+    "name": "Moraca",
+    "detail": "LOW",
+    "median": 3.466173500015657,
+    "p95": 4.542245000038747,
+    "frames": 80
+  },
+  {
+    "repeat": 2,
+    "version": "0118",
+    "stage": 7,
+    "name": "Moraca",
+    "detail": "LOW",
+    "median": 3.6099149999984093,
+    "p95": 6.4492189999896254,
+    "frames": 80
+  }
+]

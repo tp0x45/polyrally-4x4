@@ -1,0 +1,196 @@
+{
+  "stage": "adriatic_gp",
+  "tick_hz": 60,
+  "description": "Headless CPU commands, full physics, contacts and race rules; no networking or rendering.",
+  "scenarios": [
+    {
+      "profile": "ARCADE",
+      "difficulty": "NORMAL",
+      "laps": 1,
+      "cars": [
+        "duster",
+        "niva",
+        "yugo",
+        "golf"
+      ],
+      "ticks": 9017,
+      "contacts": 0,
+      "finished": 4,
+      "results": [
+        [
+          1,
+          1,
+          22,
+          8946
+        ],
+        [
+          3,
+          1,
+          22,
+          8964
+        ],
+        [
+          0,
+          1,
+          22,
+          8979
+        ],
+        [
+          2,
+          1,
+          22,
+          9017
+        ]
+      ],
+      "median_ms": 0.6808,
+      "p95_ms": 0.9207
+    },
+    {
+      "profile": "BALANCED",
+      "difficulty": "NORMAL",
+      "laps": 1,
+      "cars": [
+        "duster",
+        "niva",
+        "yugo",
+        "golf"
+      ],
+      "ticks": 9093,
+      "contacts": 68,
+      "finished": 4,
+      "results": [
+        [
+          1,
+          1,
+          22,
+          9032
+        ],
+        [
+          3,
+          1,
+          22,
+          9049
+        ],
+        [
+          0,
+          1,
+          22,
+          9054
+        ],
+        [
+          2,
+          1,
+          22,
+          9093
+        ]
+      ],
+      "median_ms": 0.6857,
+      "p95_ms": 0.9617
+    },
+    {
+      "profile": "ARCADE",
+      "difficulty": "EASY",
+      "laps": 1,
+      "cars": [
+        "duster",
+        "niva",
+        "yugo",
+        "golf"
+      ],
+      "ticks": 10830,
+      "contacts": 0,
+      "finished": 4,
+      "results": [
+        [
+          1,
+          1,
+          22,
+          10739
+        ],
+        [
+          3,
+          1,
+          22,
+          10762
+        ],
+        [
+          0,
+          1,
+          22,
+          10788
+        ],
+        [
+          2,
+          1,
+          22,
+          10830
+        ]
+      ],
+      "median_ms": 0.6642,
+      "p95_ms": 0.9531
+    },
+    {
+      "profile": "ARCADE",
+      "difficulty": "HARD",
+      "laps": 1,
+      "cars": [
+        "duster",
+        "niva",
+        "yugo",
+        "golf"
+      ],
+      "ticks": 8134,
+      "contacts": 15,
+      "finished": 4,
+      "results": [
+        [
+          1,
+          1,
+          22,
+          8075
+        ],
+        [
+          3,
+          1,
+          22,
+          8091
+        ],
+        [
+          0,
+          1,
+          22,
+          8104
+        ],
+        [
+          2,
+          1,
+          22,
+          8134
+        ]
+      ],
+      "median_ms": 0.5429,
+      "p95_ms": 0.8324
+    },
+    {
+      "profile": "ARCADE",
+      "difficulty": "NORMAL",
+      "laps": 3,
+      "cars": [
+        "golf"
+      ],
+      "ticks": 26855,
+      "contacts": 0,
+      "finished": 1,
+      "results": [
+        [
+          0,
+          3,
+          22,
+          26855
+        ]
+      ],
+      "median_ms": 0.1145,
+      "p95_ms": 0.3073
+    }
+  ]
+}

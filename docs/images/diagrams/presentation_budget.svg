@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" font-family="Arial,sans-serif">
+<rect width="960" height="470" rx="12" fill="#f3f5f7"/>
+<g fill="#203541"><text x="32" y="39" font-size="25" font-weight="bold">Presentation pipeline — v0.10.8</text><text x="32" y="64" font-size="15">Fixed-step simulation is authoritative; render snapshots are transient.</text></g>
+<g stroke="#486879" stroke-width="2" fill="#e3edf0"><rect x="32" y="94" width="250" height="110" rx="8"/><rect x="355" y="94" width="250" height="110" rx="8"/><rect x="678" y="94" width="250" height="110" rx="8"/></g>
+<g fill="#203541" font-size="17" font-weight="bold"><text x="50" y="122">60 Hz physics</text><text x="373" y="122">Presentation snapshot</text><text x="696" y="122">Camera + renderer</text></g>
+<g fill="#354b56" font-size="15"><text x="50" y="147">Previous + current pose</text><text x="50" y="170">Race timer / contacts</text><text x="50" y="191">Exact replay records</text><text x="373" y="147">Accumulator fraction α</text><text x="373" y="170">Position / angle blend</text><text x="373" y="191">No feedback into physics</text><text x="696" y="147">Smooth chase target</text><text x="696" y="170">Conservative visibility</text><text x="696" y="191">Depth-sorted drawing</text></g>
+<g stroke="#486879" stroke-width="3" fill="#486879"><path d="M282 150 H350 M605 150 H673"/><path d="M350 150 l-10 -6 v12z M673 150 l-10 -6 v12z"/></g>
+<rect x="32" y="230" width="896" height="205" rx="8" fill="#fff" stroke="#a9b9c1"/>
+<g fill="#203541" font-size="16" font-weight="bold"><text x="52" y="258">Opponent detail — projected screen size, with hysteresis</text></g>
+<g fill="#d5dfdf" stroke="#354b56" stroke-width="2" stroke-linejoin="round"><path d="M60 347 L95 301 H185 L220 345 L248 352 V382 H53 V352Z"/><path d="M339 348 L366 315 H436 L462 348 L481 353 V378 H332 V353Z"/><path d="M638 350 L657 329 H706 L723 350 L735 354 V372 H632 V354Z"/></g>
+<g fill="#527b91"><path d="M100 306 H180 L210 345 H71Z"/><path d="M369 319 H432 L455 347 H346Z"/><path d="M660 332 H703 L719 349 H644Z"/></g>
+<g fill="#26343e"><circle cx="95" cy="380" r="17"/><circle cx="207" cy="380" r="17"/><circle cx="366" cy="378" r="13"/><circle cx="450" cy="378" r="13"/><circle cx="656" cy="372" r="9"/><circle cx="714" cy="372" r="9"/></g>
+<g stroke="#8a9da5" stroke-width="2"><path d="M151 306 V345 M151 350 V378 M70 367 H230"/><path d="M406 319 V347"/></g>
+<g fill="#354b56" font-size="15"><text x="60" y="415">Full: 211–254 faces*</text><text x="333" y="415">Medium: 60 faces*</text><text x="632" y="415">Far: 56 faces*</text></g>
+<text x="32" y="457" font-size="12" fill="#526775">*Before back-face culling, body and four wheels. Schematic shapes, not screenshots.</text></svg>

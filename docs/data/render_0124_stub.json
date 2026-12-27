@@ -1,0 +1,101 @@
+{
+  "note": "Completed 12 of 16 planned runs; remaining Mora\u010da pair not completed before tool timeout. SDL stub, static chase start, 800x600, 3 AI, one run per condition.",
+  "runs": [
+    {
+      "stage": 0,
+      "detail": "HIGH",
+      "version": "0.12.3",
+      "median_ms": 5.2166815,
+      "p95_ms": 6.366696,
+      "frames": 80
+    },
+    {
+      "stage": 0,
+      "detail": "HIGH",
+      "version": "0.12.4",
+      "median_ms": 6.062854,
+      "p95_ms": 9.001257,
+      "frames": 80
+    },
+    {
+      "stage": 0,
+      "detail": "LOW",
+      "version": "0.12.3",
+      "median_ms": 3.6497395,
+      "p95_ms": 4.803352,
+      "frames": 80
+    },
+    {
+      "stage": 0,
+      "detail": "LOW",
+      "version": "0.12.4",
+      "median_ms": 4.3309925,
+      "p95_ms": 5.837815,
+      "frames": 80
+    },
+    {
+      "stage": 3,
+      "detail": "HIGH",
+      "version": "0.12.3",
+      "median_ms": 7.734992,
+      "p95_ms": 11.040678,
+      "frames": 80
+    },
+    {
+      "stage": 3,
+      "detail": "HIGH",
+      "version": "0.12.4",
+      "median_ms": 7.906172,
+      "p95_ms": 11.808035,
+      "frames": 80
+    },
+    {
+      "stage": 3,
+      "detail": "LOW",
+      "version": "0.12.3",
+      "median_ms": 4.946624,
+      "p95_ms": 8.477758,
+      "frames": 80
+    },
+    {
+      "stage": 3,
+      "detail": "LOW",
+      "version": "0.12.4",
+      "median_ms": 4.3738205,
+      "p95_ms": 9.320315,
+      "frames": 80
+    },
+    {
+      "stage": 5,
+      "detail": "HIGH",
+      "version": "0.12.3",
+      "median_ms": 5.831928,
+      "p95_ms": 10.492111,
+      "frames": 80
+    },
+    {
+      "stage": 5,
+      "detail": "HIGH",
+      "version": "0.12.4",
+      "median_ms": 6.115652,
+      "p95_ms": 11.911623,
+      "frames": 80
+    },
+    {
+      "stage": 5,
+      "detail": "LOW",
+      "version": "0.12.3",
+      "median_ms": 4.4645575,
+      "p95_ms": 7.306111,
+      "frames": 80
+    },
+    {
+      "stage": 5,
+      "detail": "LOW",
+      "version": "0.12.4",
+      "median_ms": 3.984791,
+      "p95_ms": 7.055806,
+      "frames": 80
+    }
+  ]
+}

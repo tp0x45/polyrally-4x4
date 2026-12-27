@@ -1,0 +1,13 @@
+{
+  "method": "Static CPU-only start scenes, stub SDL, different track layouts, one run each, 800x600 LOW, 3 rivals",
+  "v0.12.5": {
+    "median_ms": 3.2847734998995293,
+    "p95_ms": 4.443560999789042,
+    "frames": 80
+  },
+  "v0.12.6": {
+    "median_ms": 3.4656300001643103,
+    "p95_ms": 4.218841999772849,
+    "frames": 80
+  }
+}
